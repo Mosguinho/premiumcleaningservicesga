@@ -134,7 +134,7 @@ export const Hero: React.FC = () => {
       <BubbleDivider
         fill="#FDF9F6"
         secondaryFill="rgba(253, 249, 246, 0.58)"
-        className="-mt-14 sm:-mt-20 lg:-mt-24 z-20"
+        className="-mt-16 sm:-mt-24 lg:-mt-28 z-20"
       />
     </section>
   )
